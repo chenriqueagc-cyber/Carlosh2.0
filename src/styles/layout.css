@@ -1,0 +1,282 @@
+/* Identidade sobre o sistema do taste-skill: mesma paleta, um só nível de superfície. */
+:root:root {
+  --p-bg: #05070e;
+  --p-surface: #0b1120;
+  --p-ink: #f8fafc;
+  --p-muted: #94a3b8;
+  --p-accent: #00e5ff;
+  --p-accent-ink: #05070e;
+  --p-action: #00e5ff;
+  --p-action-ink: #05070e;
+  --p-inv-bg: #f8fafc;
+  --p-inv-surface: #e2e8f0;
+  --p-inv-ink: #05070e;
+  --p-inv-muted: #475569;
+  --p-inv-accent: #05070e;
+  --p-inv-accent-ink: #f8fafc;
+  --p-inv-action: #05070e;
+  --p-inv-action-ink: #f8fafc;
+
+  --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-text: 'Inter', -apple-system, 'Segoe UI', sans-serif;
+  --font-body: var(--font-text);
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+  --display-weight: 500;
+}
+
+body {
+  font-family: var(--font-text);
+}
+
+/* Skip link */
+.skip-link {
+  background: var(--accent-cyan);
+  color: var(--bg-deep);
+  font-weight: 600;
+}
+
+/* Nav */
+.nav {
+  background: color-mix(in oklab, var(--p-bg) 82%, transparent);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(12px);
+}
+
+.nav__logo {
+  font-family: var(--font-mono);
+  letter-spacing: -0.02em;
+}
+
+.nav__logo .mark {
+  display: inline;
+  width: auto;
+  height: auto;
+  background: none;
+  color: var(--accent-cyan);
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+}
+
+.nav__link[aria-current='page'] {
+  color: var(--accent-cyan);
+}
+
+.nav__link[aria-current='page']::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -6px;
+  height: 2px;
+  background: var(--accent-cyan);
+}
+
+.nav__item {
+  position: relative;
+}
+
+@media (max-width: 1199px) {
+  .nav__links {
+    display: none;
+  }
+
+  .nav--open .nav__links {
+    display: flex;
+    position: absolute;
+    inset: var(--nav) 0 auto 0;
+    flex-direction: column;
+    gap: var(--s-2);
+    padding: var(--s-4) var(--gut) var(--s-6);
+    background: var(--p-bg);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .nav__actions {
+    display: flex;
+    margin-left: auto;
+  }
+
+  .nav__toggle {
+    display: inline-grid;
+    place-items: center;
+    flex: none;
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--r-btn);
+    background: transparent;
+    color: var(--ink);
+    cursor: pointer;
+  }
+}
+
+/* Voltar ao topo */
+.back-to-top {
+  position: fixed;
+  right: var(--s-5);
+  bottom: var(--s-5);
+  z-index: 40;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-btn);
+  background: var(--p-surface);
+  color: var(--accent-cyan);
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition:
+    opacity var(--duration-fast) var(--ease-smooth-out),
+    transform var(--duration-fast) var(--ease-smooth-out),
+    visibility var(--duration-fast) var(--ease-linear);
+}
+
+.back-to-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Fechamento */
+.closing {
+  background:
+    radial-gradient(60% 80% at 50% 0%, color-mix(in oklab, var(--accent-cyan) 8%, transparent), transparent 70%),
+    var(--p-bg);
+  border-top: 1px solid var(--line);
+}
+
+.closing__inner {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  row-gap: var(--s-8);
+  height: 100%;
+}
+
+.closing__top {
+  align-self: center;
+}
+
+.closing__bottom {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+}
+
+.closing__mark {
+  margin: 0 0 var(--s-2);
+  color: var(--accent-cyan);
+  font-family: var(--font-mono);
+  font-size: var(--t-label);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.closing__name {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(var(--t-h3), 3.2vw, var(--t-h1));
+  font-weight: var(--display-weight);
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  text-wrap: balance;
+}
+
+.closing__degree {
+  margin: var(--s-2) 0 0;
+  color: var(--muted);
+}
+
+.closing__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-5);
+  padding-top: var(--s-4);
+  border-top: 1px solid var(--line);
+}
+
+.closing__links a {
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: var(--t-small);
+  text-decoration: none;
+  transition: color var(--duration-quick) var(--ease-smooth-out);
+}
+
+.closing__links a:hover {
+  color: var(--accent-cyan);
+}
+
+.closing__legal {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--s-2) var(--s-5);
+  padding-top: var(--s-4);
+  border-top: 1px solid var(--line);
+}
+
+.closing__legal p {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--t-label);
+}
+
+.nav__logo-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  line-height: 1.05;
+}
+
+.nav__logo-name {
+  font-family: var(--font-display);
+  font-size: 0.78em;
+  letter-spacing: -0.02em;
+}
+
+.nav__logo-sub {
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.48em;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 480px) {
+  .nav__logo-sub {
+    display: none;
+  }
+}
+
+.nav { background: var(--p-bg); }
+.nav__logo-text { flex-direction: row; align-items: baseline; gap: var(--s-2); white-space: nowrap; }
+.nav__logo-sub { font-size: var(--t-label); }
+.closing__top { align-self: stretch; display: flex; flex-direction: column; justify-content: space-evenly; }
+.closing__name { max-width: 12ch; font-size: clamp(48px, 8.5vw, 128px); }
+.closing__links { align-items: center; }
+.closing__links .back-to-top { position: static; margin-left: auto; }
+#closing-terminal:empty { display: none; }
+@media (max-width: 900px) {
+  footer.closing { --padt: 56px; }
+  footer.closing > .wrap { grid-template-rows: auto auto auto; align-content: space-between; row-gap: var(--s-3); }
+  .closing__name { font-size: clamp(36px, 6vw, 60px); max-width: none; }
+}
+
+/* tablet: fecha o vão entre contato e rodapé alinhando o --padt do closing ao gap mediano (~120px) */
+@media (min-width: 901px) and (max-width: 1279px) {
+  footer.closing { --padt: 64px; }
+}
+@media (max-width: 639px) {
+  footer.closing { --hm: 2; }
+  footer.closing > .wrap { grid-template-rows: 1fr 1fr auto; }
+  .closing__top { justify-content: center; }
+  .closing__name { font-size: clamp(52px, 15vw, 72px); }
+}
+
+@media (max-width: 639px) {
+  footer.closing { --padt: 40px; --padb: 32px; }
+  .closing__top { justify-content: flex-start; }
+}

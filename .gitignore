@@ -1,0 +1,21 @@
+
+# Dependências
+node_modules/
+
+# Build
+dist/
+
+# Testes
+test-results/
+playwright-report/
+coverage/
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Logs e cache
+*.log
+.vite/
+.DS_Store

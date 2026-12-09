@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  
+  <!-- SEO & Metadados -->
+  <title>Carlos Henrique Aguiar Caldas | Inteligência Artificial & Tecnologia</title>
+  <meta name="description" content="Site profissional e portfólio de Carlos Henrique Aguiar Caldas. Graduando em Inteligência Artificial (UFDPar) e Técnico em Informática (IFMA). Especialista em Python, Machine Learning, Linux e Automação com IA.">
+  <meta name="keywords" content="Carlos Henrique Aguiar Caldas, Inteligência Artificial, Machine Learning, Python, Linux, UFDPar, IFMA, Chatbots, Fine-tuning, Automação com IA, Portfólio, Desenvolvedor">
+  <meta name="author" content="Carlos Henrique Aguiar Caldas">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Redes Sociais -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://br.linkedin.com/in/carlos-henrique-aguiar-caldas-782b23254">
+  <meta property="og:title" content="Carlos Henrique Aguiar Caldas | Inteligência Artificial & Tecnologia">
+  <meta property="og:description" content="Construindo soluções, explorando possibilidades e transformando tecnologia em inovação. Graduando em IA pela UFDPar e Técnico em Informática pelo IFMA.">
+  <meta property="og:locale" content="pt_BR">
+
+  <!-- Favicon SVG -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='25' fill='%23050811'/%3E%3Ccircle cx='50' cy='50' r='38' stroke='%2300e5ff' stroke-width='4' fill='none' stroke-dasharray='15 8'/%3E%3Cpath d='M36 30 H64 A 18 18 0 0 1 64 70 H36 Z' fill='none' stroke='%23ff2a5f' stroke-width='6'/%3E%3Ctext x='50' y='58' font-family='sans-serif' font-weight='900' font-size='26' fill='%2300e5ff' text-anchor='middle'%3ECC%3C/text%3E%3C/svg%3E">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Estilos CSS -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Schema.org JSON-LD para Indexação Semântica -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Carlos Henrique Aguiar Caldas",
+    "jobTitle": "Especialista em Inteligência Artificial & Desenvolvedor",
+    "url": "https://br.linkedin.com/in/carlos-henrique-aguiar-caldas-782b23254",
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Universidade Federal do Delta do Parnaíba (UFDPar)"
+      },
+      {
+        "@type": "EducationalOrganization",
+        "name": "Instituto Federal de Educação, Ciência e Tecnologia do Maranhão (IFMA)"
+      }
+    ],
+    "knowsAbout": [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Python",
+      "Java",
+      "JavaScript",
+      "Linux",
+      "Shell Script",
+      "Chatbots",
+      "Model Fine-tuning"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Link de acessibilidade para navegação rápida -->
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+
+  <!-- Barra de Progresso de Rolagem -->
+  <div id="scroll-progress-bar" aria-hidden="true"></div>
+
+  <!-- Canvas Dinâmico de Rede Neural & Luzes de Fundo -->
+  <canvas id="neural-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow-2" aria-hidden="true"></div>
+
+  <!-- ========================================================================
+       CABEÇALHO & BARRA DE NAVEGAÇÃO
+       ======================================================================== -->
+  <header class="site-header" role="banner">
+    <div class="container nav-wrapper">
+      <a href="#hero" class="logo-brand" aria-label="Página inicial de Carlos Henrique Aguiar Caldas">
+        <div class="logo-symbol">CC</div>
+        <div class="logo-text">
+          <span>Carlos Henrique</span>
+          <span class="logo-text-sub">AI &amp; Tech</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navegação principal">
+        <ul class="nav-links">
+          <li class="nav-item"><a href="#sobre">Sobre</a></li>
+          <li class="nav-item"><a href="#formacao">Formação</a></li>
+          <li class="nav-item"><a href="#competencias">Competências</a></li>
+          <li class="nav-item"><a href="#experiencia">Trajetória</a></li>
+          <li class="nav-item"><a href="#projetos">Projetos</a></li>
+          <li class="nav-item"><a href="#certificacoes">Qualificações</a></li>
+          <li class="nav-item"><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://br.linkedin.com/in/carlos-henrique-aguiar-caldas-782b23254" target="_blank" rel="noopener noreferrer" class="btn-icon" aria-label="Perfil do LinkedIn">
+          <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76c.92 0 1.66-.74 1.66-1.66a1.66 1.66 0 0 0-1.66-1.66 1.66 1.66 0 0 0-1.66 1.66c0 .92.74 1.66 1.66 1.66m1.4 9.74v-8.37H5.06v8.37h2.8z"/></svg>
+        </a>
+        <a href="#contato" class="btn btn-secondary" style="padding: 0.55rem 1.2rem; font-size: 0.88rem;">Fale Comigo</a>
+      </div>
+
+      <button class="mobile-menu-btn" aria-label="Abrir menu de navegação" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       CONTEÚDO PRINCIPAL
+       ======================================================================== -->
+  <main id="conteudo-principal">
+
+    <!-- SEÇÃO HERO -->
+    <section id="hero" class="hero-section" aria-label="Apresentação inicial">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge-wrapper reveal">
+            <span class="badge badge-pulse">Inteligência Artificial &amp; Computação</span>
+            <span class="badge badge-red">UFDPar &bull; IFMA</span>
+          </div>
+
+          <h1 class="hero-name reveal">
+            Carlos Henrique <br>
+            <span class="highlight-gradient">Aguiar Caldas</span>
+          </h1>
+
+          <div class="hero-headline reveal">
+            "Construindo soluções, explorando possibilidades e transformando tecnologia em inovação."
+          </div>
+
+          <p class="hero-summary reveal">
+            Bacharelado em Inteligência Artificial pela <strong>UFDPar</strong> e Técnico em Informática pelo <strong>IFMA</strong>. Atuação com foco em Machine Learning, automação inteligente, fine-tuning de modelos e engenharia de sistemas com infraestrutura Linux e servidores de alta performance.
+          </p>
+
+          <div class="hero-cta-group reveal">
+            <a href="#experiencia" class="btn btn-primary">
+              <span>Conheça minha trajetória</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="#contato" class="btn btn-secondary">
+              <span>Entre em contato</span>
+            </a>
+          </div>
+
+          <div class="hero-socials reveal">
+            <span class="hero-socials-label">Conexões profissionais:</span>
+            <a href="https://br.linkedin.com/in/carlos-henrique-aguiar-caldas-782b23254" target="_blank" rel="noopener noreferrer" class="btn-icon" aria-label="LinkedIn de Carlos Henrique">
+              <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76c.92 0 1.66-.74 1.66-1.66a1.66 1.66 0 0 0-1.66-1.66 1.66 1.66 0 0 0-1.66 1.66c0 .92.74 1.66 1.66 1.66m1.4 9.74v-8.37H5.06v8.37h2.8z"/></svg>
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn-icon" aria-label="GitHub de Carlos Henrique">
+              <svg viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Terminal Neural Gráfico -->
+        <div class="hero-visual-card reveal">
+          <div class="neural-card">
+            <div class="terminal-header">
+              <div class="terminal-dots">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <div class="terminal-title">caldas@neural-core: ~</div>
+              <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--accent-cyan);">SYS.READY</div>
+            </div>
+
+            <div class="terminal-body">
+              <div class="terminal-row">
+                <span class="terminal-prompt">$</span>
+                <span class="terminal-cmd">whoami</span>
+              </div>
+              <div class="terminal-output">
+                Carlos Henrique Aguiar Caldas <span class="terminal-accent-cyan">[AI Researcher &amp; Developer]</span>
+              </div>
+
+              <div class="terminal-row">
+                <span class="terminal-prompt">$</span>
+                <span class="terminal-cmd">cat /etc/formation.profile</span>
+              </div>
+              <div class="terminal-output">
+                &bull; B.S. in Artificial Intelligence (UFDPar)<br>
+                &bull; Tech Degree in Informatics (IFMA)
+              </div>
+
+              <div class="terminal-row">
+                <span class="terminal-prompt">$</span>
+                <span class="terminal-cmd">ai-agent --status --evaluate</span>
+              </div>
+              <div class="terminal-output">
+                &bull; Core Stack: <span class="terminal-accent-cyan">Python, Java, JS, Shell</span><br>
+                &bull; Systems: <span class="terminal-accent-red">Linux Arch/Ubuntu, Networks, Servers</span><br>
+                &bull; Deep Tech: <span class="terminal-accent-blue">ML, Fine-tuning, Smart Chatbots</span>
+              </div>
+
+              <div class="terminal-row">
+                <span class="terminal-prompt">$</span>
+                <span class="terminal-cmd" id="neural-training-stat">Loss: 0.0142 | Epoch: 50/50 [Completed]</span>
+              </div>
+
+              <div class="status-grid">
+                <div class="status-box">
+                  <div class="status-label">Modo Operacional</div>
+                  <div class="status-val">
+                    <span style="color: #10b981;">&bull;</span> Ativo &amp; Aberto
+                  </div>
+                </div>
+                <div class="status-box">
+                  <div class="status-label">Ambiente Primário</div>
+                  <div class="status-val">Linux / AI Labs</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO SOBRE MIM -->
+    <section id="sobre" class="section" aria-labelledby="sobre-titulo">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Apresentação</span>
+          <h2 id="sobre-titulo" class="section-title">Trajetória orientada à inovação</h2>
+          <p class="section-description">A integração entre conhecimento prático de infraestrutura e o estado da arte em inteligência artificial.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              Minha paixão pela tecnologia começou com uma base rigorosa no <strong>Instituto Federal do Maranhão (IFMA)</strong>, onde me formei como <strong>Técnico em Informática</strong>. Durante esse período, desenvolvi um entendimento aprofundado sobre o funcionamento essencial dos computadores: redes, arquitetura, automação com Shell Script e a confiabilidade de ambientes <strong>Linux e administração de servidores</strong>.
+            </p>
+            <p>
+              Essa sólida compreensão da base computacional me impulsionou naturalmente a dar o próximo passo: ingressar no <strong>Bacharelado em Inteligência Artificial</strong> pela <strong>Universidade Federal do Delta do Parnaíba (UFDPar)</strong>.
+            </p>
+            <p>
+              Hoje, meu foco profissional une esses dois pilares: a precisão e robustez da engenharia de sistemas com a capacidade transformadora da <strong>Inteligência Artificial, Machine Learning, desenvolvimento de chatbots inteligentes e fine-tuning de modelos</strong>.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight-card">
+                <div class="highlight-card-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                </div>
+                <div class="highlight-title">Visão de Engenharia</div>
+                <div class="highlight-desc">Capacidade de atuar desde o nível de sistema e automação até arquiteturas neurais avançadas.</div>
+              </div>
+
+              <div class="highlight-card">
+                <div class="highlight-card-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+                <div class="highlight-title">Aprendizado Contínuo</div>
+                <div class="highlight-desc">Pesquisa constante em novos modelos, automações de fluxos e técnicas de otimização de IA.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-pillars reveal">
+            <div class="philosophy-panel">
+              <div class="philosophy-quote">
+                "A tecnologia atinge seu valor máximo quando conecta uma base estrutural sólida à inteligência capaz de resolver problemas reais."
+              </div>
+
+              <div class="pillar-list">
+                <div class="pillar-item">
+                  <div class="pillar-bullet"></div>
+                  <div class="pillar-content">
+                    <h4>Fundação Técnica Robusta</h4>
+                    <p>Experiência prática com Linux, Shell Script, redes e gestão de servidores adquirida desde o IFMA.</p>
+                  </div>
+                </div>
+
+                <div class="pillar-item">
+                  <div class="pillar-bullet"></div>
+                  <div class="pillar-content">
+                    <h4>Vanguarda em Inteligência Artificial</h4>
+                    <p>Modelagem matemática, algoritmos de Machine Learning, pipelines de dados e LLMs pela UFDPar.</p>
+                  </div>
+                </div>
+
+                <div class="pillar-item">
+                  <div class="pillar-bullet"></div>
+                  <div class="pillar-content">
+                    <h4>Automação e Criação de Soluções</h4>
+                    <p>Desenvolvimento de agentes conversacionais, automação de processos e integração de APIs modernas.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO FORMAÇÃO ACADÊMICA -->
+    <section id="formacao" class="section" aria-labelledby="formacao-titulo">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Formação Institucional</span>
+          <h2 id="formacao-titulo" class="section-title">Base Acadêmica &amp; Técnica</h2>
+          <p class="section-description">Instituições públicas federais de excelência que fundamentam meus princípios técnicos e científicos.</p>
+        </div>
+
+        <div class="education-grid">
+          <!-- Card UFDPar -->
+          <div class="edu-card reveal">
+            <div>
+              <div class="edu-top">
+                <div class="edu-icon-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                  </svg>
+                </div>
+                <span class="edu-period">Graduação &bull; Em Andamento</span>
+              </div>
+              <h3 class="edu-degree">Bacharelado em Inteligência Artificial</h3>
+              <div class="edu-institution">Universidade Federal do Delta do Parnaíba (UFDPar)</div>
+              <p class="edu-desc">
+                Formação de nível superior com ênfase teórica e aplicada em Inteligência Artificial, aprendizado de máquina supervisionado e não supervisionado, redes neurais profundas, processamento de linguagem natural, visão computacional e otimização matemática de algoritmos.
+              </p>
+            </div>
+            <div class="edu-tags">
+              <span class="edu-tag">Inteligência Artificial</span>
+              <span class="edu-tag">Machine Learning</span>
+              <span class="edu-tag">Python &amp; Algoritmos</span>
+              <span class="edu-tag">Deep Learning</span>
+              <span class="edu-tag">Modelagem Matemática</span>
+            </div>
+          </div>
+
+          <!-- Card IFMA -->
+          <div class="edu-card accent-red reveal">
+            <div>
+              <div class="edu-top">
+                <div class="edu-icon-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                    <line x1="8" y1="21" x2="16" y2="21"></line>
+                    <line x1="12" y1="17" x2="12" y2="21"></line>
+                  </svg>
+                </div>
+                <span class="edu-period">Formação Técnica Concluída</span>
+              </div>
+              <h3 class="edu-degree">Técnico em Informática</h3>
+              <div class="edu-institution">Instituto Federal do Maranhão (IFMA)</div>
+              <p class="edu-desc">
+                Formação técnica consolidada em lógica de programação, arquitetura e manutenção de computadores, infraestrutura e protocolos de redes de dados, sistemas operacionais (com ênfase em distribuições Linux), Shell Script e administração de servidores.
+              </p>
+            </div>
+            <div class="edu-tags">
+              <span class="edu-tag">Linux &amp; Shell Script</span>
+              <span class="edu-tag">Redes de Computadores</span>
+              <span class="edu-tag">Administração de Servidores</span>
+              <span class="edu-tag">Lógica de Programação</span>
+              <span class="edu-tag">Hardware &amp; Sistemas</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO COMPETÊNCIAS TÉCNICAS -->
+    <section id="competencias" class="section" aria-labelledby="competencias-titulo">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Stack de Conhecimento</span>
+          <h2 id="competencias-titulo" class="section-title">Competências Técnicas</h2>
+          <p class="section-description">Tecnologias, ferramentas e disciplinas dominadas através de estudos aprofundados e projetos práticos.</p>
+        </div>
+
+        <div class="skills-container">
+          <!-- 1. Linguagens de Programação -->
+          <div class="skill-category reveal">
+            <div class="category-header">
+              <div class="category-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </div>
+              <h3 class="category-title">Linguagens de Programação</h3>
+            </div>
+            <div class="skills-grid">
+              <!-- Python -->
+              <div class="skill-card">
+                <div class="skill-tech-icon">
+                  <svg viewBox="0 0 24 24" fill="#00e5ff"><path d="M11.9 2c-3.7 0-3.5 1.6-3.5 1.6l.01 1.7h3.6v.5H5.4S2 5.4 2 9.2s3 3.6 3 3.6h1.8v-1.7s-.1-2 2-2h3.5c1.8 0 1.8-1.7 1.8-1.7V3.8s.5-1.8-2.2-1.8zm-2 1.1c.4 0 .7.3.7.7s-.3.7-.7.7-.7-.3-.7-.7.3-.7.7-.7zm2.2 18.9c3.7 0 3.5-1.6 3.5-1.6l-.01-1.7h-3.6v-.5h6.6s3.4.4 3.4-3.4-3-3.6-3-3.6h-1.8v1.7s.1 2-2 2h-3.5c-1.8 0-1.8 1.7-1.8 1.7v3.6s-.5 1.8 2.2 1.8zm2-1.1c-.4 0-.7-.3-.7-.7s.3-.7.7-.7.7.3.7.7-.3.7-.7.7z"/></svg>
+                </div>
+                <div class="skill-info">
+                  <div class="skill-name">Python</div>
+                  <div class="skill-desc">Linguagem principal para IA, Machine Learning, automação de dados e pipelines.</div>
+                </div>
+              </div>
+
+              <!-- Java -->
+              <div class="skill-card">
+                <div class="skill-tech-icon">
+                  <svg viewBox="0 0 24 24" fill="#3b82f6"><path d="M7.7 17.5s-.6.5.6.7c1.5.2 2.7.2 4.3-.1 0 0 .5.3 1 .6-3.8 1.6-8.3.1-5.9-1.2zm-.5-2.7c-1.7.4-2.8 1.4-1.2 1.7 1.9.4 4.5.3 7-.2 0 0 .3.4.6.6-3.7.8-8.8.8-6.4-2.1zm8-4.6c.4 1-.2 2-1.8 3.5-1.2 1.2-2.3 2.1-4.2 2.6-.8.2-1.6.3-2.3.3-1.6 0-2.4-.4-1.9-.9.8-.7 2.7-1 4.2-1.2 1.8-.2 3.8-.5 4.7-1.8.8-1.1.8-2 .5-2.6 0 0 .5.1.8.1zm-3.6-5.4s1.7 1.7-1.6 4.3c-2.6 2-1 3.4-1 3.4s-.7-.9.3-1.9c1.2-1.1 2.3-2.1 1.7-3.6-.6-1.3-.9-1.8.6-2.2z"/></svg>
+                </div>
+                <div class="skill-info">
+                  <div class="skill-name">Java</div>
+                  <div class="skill-desc">Programação orientada a objetos robusta, estruturas de dados e lógica empresarial.</div>
+                </div>
+              </div>
+
+              <!-- JavaScript -->
+              <div class="skill-card">
+                <div class="skill-tech-icon">
+                  <svg viewBox="0 0 24 24" fill="#f59e0b"><path d="M3 3h18v18H3V3zm14.5 13.9c.7 0 1.2-.4 1.2-1.1v-3.7h-1.5v3.5c0 .3-.1.4-.4.4-.2 0-.4-.1-.5-.4l-1.3.8c.4.9 1.3 1.5 2.5 1.5zm-5.7-.1c1.2 0 1.9-.6 1.9-1.5 0-1-.7-1.4-1.6-1.8l-.5-.2c-.5-.2-.7-.4-.7-.7 0-.3.3-.6.7-.6.5 0 .8.2 1 .7l1.2-.8c-.4-.8-1.1-1.2-2.2-1.2-1.2 0-1.9.7-1.9 1.6 0 .9.6 1.4 1.5 1.7l.5.2c.5.2.8.4.8.8 0 .4-.4.6-.8.6-.6 0-1-.3-1.2-.8l-1.3.8c.5 1 1.3 1.7 2.9 1.7z"/></svg>
+                </div>
+                <div class="skill-info">
+                  <div class="skill-name">JavaScript</div>
+                  <div class="skill-desc">Aplicações dinâmicas, interatividade assíncrona, integração de APIs e web.</div>
+                </div>
+              </div>
+
+              <!-- Shell Script -->
+              <div class="skill-card">
+                <div class="skill-tech-icon">
+                  <svg viewBox="0 0 24 24" fill="#ff2a5f"><path d="M3 5h18v14H3V5zm2 2v10h14V7H5zm2 2h2v2H7V9zm3 3h4v2h-4v-2zm-3 2h2v2H7v-2z"/></svg>
+                </div>
+                <div class="skill-info">
+                  <div class="skill-name">Shell Script / Bash</div>
+                  <div class="skill-desc">Automação de rotinas operacionais, administração e manipulação de fluxos no terminal.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. Inteligência Artificial & Machine Learning -->
+          <div class="skill-category reveal">
+            <div class="category-header">
+              <div class="category-icon red">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+              </div>
+              <h3 class="category-title">Inteligência Artificial &amp; Machine Learning</h3>
+            </div>
+            <div class="skills-grid">
+              <div class="skill-card">
+                <div class="skill-tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#ff2a5f" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg></div>
+                <div class="skill-info">
+                  <div class="skill-name">Machine Learning</div>
+                  <div class="skill-desc">Treinamento, validação e aplicação de modelos preditivos e algoritmos estatísticos.</div>
+                </div>
+              </div>
+
+              <div class="skill-card">
+                <div class="skill-tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#ff2a5f" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg></div>
+                <div class="skill-info">
+                  <div class="skill-name">Desenvolvimento de Chatbots</div>
+                  <div class="skill-desc">Criação de assistentes inteligentes, processamento de linguagem e fluxos conversacionais.</div>
+                </div>
+              </div>
+
+              <div class="skill-card">
+                <div class="skill-tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#ff2a5f" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg></div>
+                <div class="skill-info">
+                  <div class="skill-name">Fine-Tuning de Modelos</div>
+                  <div class="skill-desc">Ajuste fino de pesos em LLMs e modelos para tarefas específicas com alta assertividade.</div>
+                </div>
+              </div>
+
+              <div class="skill-card">
+                <div class="skill-tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#ff2a5f" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="9" x2="15" y2="15"></line><line x1="15" y1="9" x2="9" y2="15"></line></svg></div>
+                <div class="skill-info">
+                  <div class="skill-name">Automação com IA</div>
+                  <div class="skill-desc">Orquestração de pipelines e extração inteligente de dados com modelos generativos.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Infraestrutura & Sistemas -->
+          <div class="skill-category reveal">
+            <div class="category-header">
+              <div class="category-icon blue">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+              </div>
+              <h3 class="category-title">Infraestrutura &amp; Sistemas</h3>
+            </div>
+            <div class="skills-grid">
+              <div class="skill-card">
+                <div class="skill-tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2"><path d="M4 17l6-6-6-6M12 19h8"/></svg></div>
+                <div class="skill-info">
+                  <div class="skill-name">Linux OS</div>
+                  <div class="skill-desc">Domínio avançado de linha de comando, gerenciamento de pacotes, permissões e serviços.</div>
+                </div>
+              </div>
+
+              <div class="skill-card">
+                <div class="skill-tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg></div>
+                <div class="skill-info">
+                  <div class="skill-name">Redes de Computadores</div>
+                  <div class="skill-desc">Configuração de protocolos (TCP/IP, DNS, DHCP, SSH), roteamento e topologias seguras.</div>
+                </div>
+              </div>
+
+              <div class="skill-card">
+                <div class="skill-tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg></div>
+                <div class="skill-info">
+                  <div class="skill-name">Administração de Servidores</div>
+                  <div class="skill-desc">Implantação, manutenção de servidores, monitoramento e configuração de serviços.</div>
+                </div>
+              </div>
+
+              <div class="skill-card">
+                <div class="skill-tech-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg></div>
+                <div class="skill-info">
+                  <div class="skill-name">Segurança &amp; Virtualização</div>
+                  <div class="skill-desc">Boas práticas em firewalls, chaves SSH, isolamento de processos e virtualização.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO TRAJETÓRIA / EXPERIÊNCIA -->
+    <section id="experiencia" class="section" aria-labelledby="experiencia-titulo">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Evolução &bull; Linha do Tempo</span>
+          <h2 id="experiencia-titulo" class="section-title">Trajetória Profissional &amp; Prática</h2>
+          <p class="section-description">Acompanhe a cronologia das etapas de desenvolvimento técnico e acadêmico comprovados.</p>
+        </div>
+
+        <div class="timeline">
+          <!-- Item 1: Graduação e Pesquisa UFDPar -->
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3 class="timeline-role">Graduando &bull; Pesquisa e Desenvolvimento em IA</h3>
+                <span class="timeline-period">UFDPar &bull; Período Atual</span>
+              </div>
+              <div class="timeline-company">Universidade Federal do Delta do Parnaíba</div>
+              <p class="timeline-desc">
+                Dedicação integral ao aprofundamento das teorias e práticas da Inteligência Artificial moderna, participando ativamente de projetos e estudos nas áreas de processamento de linguagem natural e aprendizado supervisionado.
+              </p>
+              <ul class="timeline-responsibilities">
+                <li>Implementação e teste de algoritmos preditivos e redes neurais em Python.</li>
+                <li>Estudos e desenvolvimento de pipelines de fine-tuning para assistentes inteligentes.</li>
+                <li>Análise estatística e manipulação de conjuntos de dados para treinamento de modelos.</li>
+              </ul>
+              <div class="timeline-tags">
+                <span class="edu-tag">Python</span>
+                <span class="edu-tag">Machine Learning</span>
+                <span class="edu-tag">Chatbots</span>
+                <span class="edu-tag">Fine-Tuning</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2: Formação e Prática Técnica IFMA -->
+          <div class="timeline-item reveal">
+            <div class="timeline-marker" style="border-color: #ff2a5f; box-shadow: 0 0 12px #ff2a5f;"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3 class="timeline-role">Técnico em Informática &bull; Prática em Sistemas e Redes</h3>
+                <span class="timeline-period">IFMA &bull; Concluído</span>
+              </div>
+              <div class="timeline-company">Instituto Federal do Maranhão</div>
+              <p class="timeline-desc">
+                Atuação em laboratórios de informática, redes de dados e rotinas de manutenção e administração de sistemas operacionais.
+              </p>
+              <ul class="timeline-responsibilities">
+                <li>Configuração e administração de estações de trabalho e servidores com sistema operacional Linux.</li>
+                <li>Elaboração de scripts em Shell/Bash para automação de tarefas e rotinas repetitivas de administração.</li>
+                <li>Estruturação e cabeamento de redes locais, configuração de roteadores, switches e serviços de rede.</li>
+              </ul>
+              <div class="timeline-tags">
+                <span class="edu-tag">Linux</span>
+                <span class="edu-tag">Shell Script</span>
+                <span class="edu-tag">Redes</span>
+                <span class="edu-tag">Servidores</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3: Estrutura Pronta para Novas Experiências -->
+          <div class="timeline-item reveal">
+            <div class="timeline-marker" style="border-color: #10b981; box-shadow: 0 0 12px #10b981;"></div>
+            <div class="timeline-content" style="border-left: 2px solid #10b981;">
+              <div class="timeline-header">
+                <h3 class="timeline-role">Novas Oportunidades &bull; Estágio, Emprego &amp; Projetos</h3>
+                <span class="timeline-period" style="color: #10b981; background: rgba(16, 185, 129, 0.1);">Disponível</span>
+              </div>
+              <div class="timeline-company">Aberto para Conexões e Contratação</div>
+              <p class="timeline-desc">
+                Buscando aplicar e expandir meus conhecimentos em Inteligência Artificial, desenvolvimento de software, automação inteligente e infraestrutura em empresas inovadoras e equipes multidisciplinares.
+              </p>
+              <div class="timeline-tags">
+                <span class="edu-tag" style="border-color: #10b981; color: #10b981;">Estágio em IA</span>
+                <span class="edu-tag" style="border-color: #10b981; color: #10b981;">Desenvolvimento de Software</span>
+                <span class="edu-tag" style="border-color: #10b981; color: #10b981;">Automação &amp; Dados</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO PROJETOS -->
+    <section id="projetos" class="section" aria-labelledby="projetos-titulo">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Portfólio Aplicado</span>
+          <h2 id="projetos-titulo" class="section-title">Projetos &amp; Soluções</h2>
+          <p class="section-description">Aplicações práticas de Inteligência Artificial, automação e infraestrutura de sistemas.</p>
+        </div>
+
+        <!-- Filtros Interativos -->
+        <div class="projects-filter-bar reveal">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="ai">Inteligência Artificial</button>
+          <button class="filter-btn" data-filter="infra">Infraestrutura &amp; Shell</button>
+          <button class="filter-btn" data-filter="dev">Desenvolvimento</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Projeto 1: Chatbot com IA e Fine-Tuning -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="project-card-header">
+              <div class="project-neural-art">
+                <svg class="project-art-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                </svg>
+              </div>
+              <span class="project-badge-tag">IA &bull; NLP</span>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">Sistema de Chatbot Inteligente &amp; Fine-Tuning</h3>
+              <p class="project-desc">
+                Estruturação de assistente conversacional inteligente com modelo ajustado (fine-tuning) para atendimento e processamento de linguagem natural focado em respostas contextualizadas e de alta precisão.
+              </p>
+              <div class="project-techs">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">NLP</span>
+                <span class="tech-tag">Fine-Tuning</span>
+                <span class="tech-tag">Chatbots</span>
+              </div>
+              <div class="project-footer-links">
+                <a href="https://github.com/chenriqueagc-cyber" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                  <span>Repositório GitHub</span>
+                </a>
+                <span style="font-size: 0.8rem; color: var(--text-muted);">UFDPar AI Lab</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 2: Automação em Linux com Shell Script -->
+          <article class="project-card reveal" data-category="infra">
+            <div class="project-card-header">
+              <div class="project-neural-art">
+                <svg class="project-art-icon" style="color: #ff2a5f;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                  <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                  <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                  <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                </svg>
+              </div>
+              <span class="project-badge-tag" style="border-color: #ff2a5f; color: #ff2a5f;">Linux &bull; Automação</span>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">Automação de Servidores &amp; Shell Scripting</h3>
+              <p class="project-desc">
+                Suite de scripts desenvolvidos para automação de rotinas em ambientes Linux, incluindo gerenciamento de backups, monitoramento de saúde de servidores, diagnóstico de redes e provisionamento ágil.
+              </p>
+              <div class="project-techs">
+                <span class="tech-tag">Linux</span>
+                <span class="tech-tag">Shell Script</span>
+                <span class="tech-tag">Bash</span>
+                <span class="tech-tag">Redes</span>
+              </div>
+              <div class="project-footer-links">
+                <a href="https://github.com/chenriqueagc-cyber" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                  <span>Repositório GitHub</span>
+                </a>
+                <span style="font-size: 0.8rem; color: var(--text-muted);">IFMA Lab</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 3: Pipeline de Modelagem Preditiva -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="project-card-header">
+              <div class="project-neural-art">
+                <svg class="project-art-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                </svg>
+              </div>
+              <span class="project-badge-tag">Machine Learning</span>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">Pipeline de Treinamento e Avaliação de Modelos</h3>
+              <p class="project-desc">
+                Fluxo completo de pré-processamento de dados brutos, engenharia de características (feature engineering) e comparação empírica de algoritmos de aprendizado de máquina para tarefas de classificação e regressão.
+              </p>
+              <div class="project-techs">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Machine Learning</span>
+                <span class="tech-tag">Data Science</span>
+                <span class="tech-tag">Jupyter</span>
+              </div>
+              <div class="project-footer-links">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                  <span>Repositório GitHub</span>
+                </a>
+                <span style="font-size: 0.8rem; color: var(--text-muted);">UFDPar</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 4: Aplicações Integradas & APIs -->
+          <article class="project-card reveal" data-category="dev">
+            <div class="project-card-header">
+              <div class="project-neural-art">
+                <svg class="project-art-icon" style="color: #3b82f6;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                  <polyline points="2 17 12 22 22 17"></polyline>
+                  <polyline points="2 12 12 17 22 12"></polyline>
+                </svg>
+              </div>
+              <span class="project-badge-tag" style="border-color: #3b82f6; color: #3b82f6;">Java &bull; JS &bull; APIs</span>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">Aplicações Integradas &amp; Consumo de Serviços</h3>
+              <p class="project-desc">
+                Construção de aplicações com persistência de dados, consumo de endpoints RESTful e interfaces responsivas integrando rotinas de backend com automações inteligentes.
+              </p>
+              <div class="project-techs">
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">REST APIs</span>
+                <span class="tech-tag">Git</span>
+              </div>
+              <div class="project-footer-links">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                  <span>Repositório GitHub</span>
+                </a>
+                <span style="font-size: 0.8rem; color: var(--text-muted);">Full-Stack</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO CERTIFICAÇÕES & QUALIFICAÇÕES -->
+    <section id="certificacoes" class="section" aria-labelledby="certificacoes-titulo">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Capacitação Contínua</span>
+          <h2 id="certificacoes-titulo" class="section-title">Certificações &amp; Cursos</h2>
+          <p class="section-description">Aprimoramento contínuo em inteligência artificial, redes, sistemas e engenharia de software.</p>
+        </div>
+
+        <div class="certifications-grid">
+          <!-- Card 1 -->
+          <div class="cert-card reveal">
+            <div>
+              <div class="cert-top">
+                <div class="cert-badge-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+                </div>
+                <span class="cert-status">Concluído</span>
+              </div>
+              <h3 class="cert-title">Fundamentos e Algoritmos de Machine Learning</h3>
+              <div class="cert-issuer">UFDPar &bull; Formação Acadêmica</div>
+              <p class="cert-desc">
+                Carga horária e prática em algoritmos de aprendizado supervisionado, árvores de decisão, regressões, máquinas de vetores de suporte (SVM) e métricas de desempenho.
+              </p>
+            </div>
+            <div class="edu-tags">
+              <span class="edu-tag">Machine Learning</span>
+              <span class="edu-tag">Python</span>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="cert-card reveal">
+            <div>
+              <div class="cert-top">
+                <div class="cert-badge-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                </div>
+                <span class="cert-status">Concluído</span>
+              </div>
+              <h3 class="cert-title">Administração de Redes &amp; Sistemas Linux</h3>
+              <div class="cert-issuer">IFMA &bull; Instituto Federal</div>
+              <p class="cert-desc">
+                Capacitação com foco em arquitetura TCP/IP, cabeamento estruturado, servidores de arquivos, firewall e rotinas automatizadas com Bash e Shell Script.
+              </p>
+            </div>
+            <div class="edu-tags">
+              <span class="edu-tag">Linux</span>
+              <span class="edu-tag">Redes</span>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="cert-card reveal">
+            <div>
+              <div class="cert-top">
+                <div class="cert-badge-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                </div>
+                <span class="cert-status">Qualificação Técnica</span>
+              </div>
+              <h3 class="cert-title">Desenvolvimento e Automação de Chatbots com IA</h3>
+              <div class="cert-issuer">Projetos &amp; Estudos Aplicados</div>
+              <p class="cert-desc">
+                Criação de agentes virtuais baseados em linguagem natural, integração de modelos generativos, fine-tuning e fluxos de automação interativa.
+              </p>
+            </div>
+            <div class="edu-tags">
+              <span class="edu-tag">Chatbots</span>
+              <span class="edu-tag">Fine-Tuning</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO CONTATO -->
+    <section id="contato" class="section" aria-labelledby="contato-titulo">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Vamos Conversar</span>
+          <h2 id="contato-titulo" class="section-title">Contato &amp; Oportunidades</h2>
+          <p class="section-description">Aberto para oportunidades profissionais, projetos em tecnologia, estágios e networking.</p>
+        </div>
+
+        <div class="contact-wrapper reveal">
+          <div class="contact-grid">
+            <!-- Informações Diretas -->
+            <div class="contact-info-col">
+              <h3 class="contact-info-title">Vamos construir algo inovador juntos?</h3>
+              <p class="contact-info-desc">
+                Se você busca um profissional com determinação, mentalidade orientada a dados e uma base sólida que une infraestrutura a inteligência artificial, estou à disposição para novos desafios.
+              </p>
+
+              <div class="contact-channels">
+                <!-- LinkedIn -->
+                <a href="https://br.linkedin.com/in/carlos-henrique-aguiar-caldas-782b23254" target="_blank" rel="noopener noreferrer" class="contact-channel-item">
+                  <div class="contact-channel-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76c.92 0 1.66-.74 1.66-1.66a1.66 1.66 0 0 0-1.66-1.66 1.66 1.66 0 0 0-1.66 1.66c0 .92.74 1.66 1.66 1.66m1.4 9.74v-8.37H5.06v8.37h2.8z"/></svg>
+                  </div>
+                  <div class="contact-channel-info">
+                    <span class="channel-label">LinkedIn Profissional</span>
+                    <span class="channel-value">carlos-henrique-aguiar-caldas</span>
+                  </div>
+                </a>
+
+                <!-- GitHub -->
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="contact-channel-item">
+                  <div class="contact-channel-icon red">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                  </div>
+                  <div class="contact-channel-info">
+                    <span class="channel-label">Repositórios de Código</span>
+                    <span class="channel-value">GitHub / Repositórios</span>
+                  </div>
+                </a>
+
+                <!-- Localização & Atuação -->
+                <div class="contact-channel-item">
+                  <div class="contact-channel-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  </div>
+                  <div class="contact-channel-info">
+                    <span class="channel-label">Localização &amp; Disponibilidade</span>
+                    <span class="channel-value">Parnaíba (PI) / Maranhão &bull; Remoto e Presencial</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Formulário Interativo -->
+            <div class="contact-form-col">
+              <form id="contact-form" class="contact-form" novalidate>
+                <div id="form-alert" class="form-alert" role="alert"></div>
+
+                <div class="form-group">
+                  <label for="name" class="form-label">Seu Nome / Empresa *</label>
+                  <input type="text" id="name" name="name" class="form-input" placeholder="Ex.: Lucas Mendes ou Empresa X" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="email" class="form-label">Seu E-mail *</label>
+                  <input type="email" id="email" name="email" class="form-input" placeholder="exemplo@dominio.com" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="subject" class="form-label">Assunto</label>
+                  <input type="text" id="subject" name="subject" class="form-input" placeholder="Oportunidade, Projeto ou Networking" value="Oportunidade Profissional / Conexão">
+                </div>
+
+                <div class="form-group">
+                  <label for="message" class="form-label">Mensagem *</label>
+                  <textarea id="message" name="message" class="form-textarea" placeholder="Descreva sua proposta, projeto ou como podemos colaborar..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary form-submit-btn">
+                  <span>Enviar Mensagem</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================================
+       RODAPÉ
+       ======================================================================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-brand-title">Carlos Henrique Aguiar Caldas</div>
+          <div class="footer-brand-desc">Bacharelado em Inteligência Artificial (UFDPar) &bull; Técnico em Informática (IFMA)</div>
+        </div>
+
+        <ul class="footer-links">
+          <li><a href="#hero">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#formacao">Formação</a></li>
+          <li><a href="#competencias">Competências</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 Carlos Henrique Aguiar Caldas. Todos os direitos reservados.
+        </div>
+        <div>
+          Desenvolvido com foco em alta performance, acessibilidade e inovação.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão Voltar ao Topo -->
+  <button id="back-to-top" class="back-to-top-btn" aria-label="Voltar ao início da página">
+    <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="12" y1="19" x2="12" y2="5"></line>
+      <polyline points="5 12 12 5 19 12"></polyline>
+    </svg>
+  </button>
+
+  <!-- Script JS Principal -->
+  <script src="main.js"></script>
+</body>
+</html>
